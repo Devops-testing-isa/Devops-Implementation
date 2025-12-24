@@ -199,3 +199,8 @@ def conflict_check():
 def feature_check():
     print("This endpoint is to check feature branch")
     return {"message": "Feature branch check endpoint"} 
+
+@app.get("/final-check")
+def final_check():
+    print("This is the final check endpoint")
+    return {"message": "Final check successful"}
